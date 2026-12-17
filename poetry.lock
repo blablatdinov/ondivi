@@ -1278,14 +1278,14 @@ shellingham = ">=1.3.0"
 
 [[package]]
 name = "types-pyyaml"
-version = "6.0.12.20261216"
+version = "6.0.12.20261217"
 description = "Typing stubs for PyYAML"
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "types_pyyaml-6.0.12.20261216-py3-none-any.whl", hash = "sha256:722ce6fa4aa260a83686b8071a4d9e1c89706ce90da1a181eaa2b06ae39fa0e3"},
-    {file = "types_pyyaml-6.0.12.20261216.tar.gz", hash = "sha256:9dc2c77adbb9268dbb62426a930665ac390cddc3d9934eb4a6a36598beb845e6"},
+    {file = "types_pyyaml-6.0.12.20261217-py3-none-any.whl", hash = "sha256:046572601c2bbc19561b8dbc9f9c1fdc3e8c560230f9b36f10c1dcc00e50731d"},
+    {file = "types_pyyaml-6.0.12.20261217.tar.gz", hash = "sha256:34474947c7dde601b2afef65857add97b9abd5a3f22b84b57202aa5449db892f"},
 ]
 
 [[package]]
@@ -1436,4 +1436,4 @@ cffi = ["cffi (>=1.17,<2.0) ; platform_python_implementation != \"PyPy\" and pyt
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10,<4.0"
-content-hash = "7871ab0829b5be8dbf779f2226c4f2f573041a6435732a0598b081db143a9650"
+content-hash = "b9be733b01e35308c1e11ebca982d58d910889e2837279fd389dd1b1adaba160"
